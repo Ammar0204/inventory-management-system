@@ -1,0 +1,25 @@
+# Local sensitive configuration (never commit credentials)
+config/config.local.php
+.env
+.env.local
+
+# User uploaded product images
+uploads/products/*
+!uploads/products/.gitkeep
+!uploads/products/.htaccess
+
+# Logs & temporary files
+*.log
+logs/
+tmp/
+cache/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" fill="none">
+  <rect width="320" height="240" rx="12" fill="#EEF3F0"/>
+  <rect x="115" y="70" width="90" height="76" rx="10" fill="#123D2B" fill-opacity="0.12" stroke="#217A57" stroke-width="2.5"/>
+  <path d="M115 95L160 116L205 95" stroke="#217A57" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 116V146" stroke="#217A57" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M138 70L160 82L182 70" stroke="#123D2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="176" text-anchor="middle" fill="#4B5563" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">No Product Image</text>
+</svg>
+
